@@ -1,0 +1,17 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "description": "matematik hisob kitob bot",
+  "license": "ISC",
+  "author": "Komiljon",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mathjs": "^15.1.0",
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}
